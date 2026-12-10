@@ -663,8 +663,8 @@
     {
       "type": "convivio",
       "title": "Convívio",
-      "date": "13/02/2027",
-      "dateISO": "2027-02-13T22:00",
+      "date": "16/02/2027",
+      "dateISO": "2027-02-16T22:00",
       "status": "MARCADO",
       "location": "Merendeira da Sé",
       "formUrl": "",
@@ -676,7 +676,7 @@
       "weekDates": "",
       "cardColor": "#1a1a2e",
       "bgImage": "",
-      "dateISOEnd": "2027-02-14T02:30"
+      "dateISOEnd": "2027-02-17T02:30"
     }
   ],
   "announcementBanner": {
@@ -3004,5 +3004,5 @@
   ],
   "forms": [],
   "autoMaintenanceEnabled": true,
-  "autoMaintenanceUntil": 1796945621421
+  "autoMaintenanceUntil": 1796945666218
 }
