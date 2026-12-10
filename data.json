@@ -58,7 +58,7 @@
   ],
   "libraryBars": [
     {
-      "src": "https://cdn.jsdelivr.net/gh/nem-estg/NEMAssets@main/assets/images/merch/merch_1795648076166_7432.png",
+      "src": "assets/convivio/logo-merendeira-transp.png",
       "addedAt": 1772684284330,
       "name": "Merendeira da Sé"
     },
@@ -580,13 +580,22 @@
       "formUrl": "",
       "nemLogo": "Vetorizado.svg",
       "guestLogo": "",
-      "barLogo": "https://cdn.jsdelivr.net/gh/nem-estg/NEMAssets@main/assets/images/merch/merch_1795648076166_7432.png",
+      "barLogo": "assets/convivio/logo-merendeira-transp.png",
       "tokenInfo": "1 senha - 2,5€ - 3 imperiais/shots da casa ou 2 sangrias/sidras/shots ou 1 bifana",
       "price": "",
       "weekDates": "",
       "cardColor": "#1a1a2e",
       "bgImage": "",
       "dateISOEnd": "2026-11-26T02:30"
+    },
+    {
+      "type": "regular",
+      "title": "Novo Evento",
+      "date": "A anunciar",
+      "dateISO": "",
+      "status": "A anunciar",
+      "location": "Local a definir",
+      "formUrl": ""
     }
   ],
   "announcementBanner": {
@@ -2913,5 +2922,6 @@
     }
   ],
   "forms": [],
-  "autoMaintenanceEnabled": true
+  "autoMaintenanceEnabled": true,
+  "autoMaintenanceUntil": 1796945224672
 }
