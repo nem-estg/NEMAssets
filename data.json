@@ -665,7 +665,7 @@
       "title": "Convívio",
       "date": "13/02/2027",
       "dateISO": "2027-02-13T22:00",
-      "status": "A anunciar",
+      "status": "MARCADO",
       "location": "Merendeira da Sé",
       "formUrl": "",
       "nemLogo": "Vetorizado.svg",
@@ -3004,5 +3004,5 @@
   ],
   "forms": [],
   "autoMaintenanceEnabled": true,
-  "autoMaintenanceUntil": 1796945535658
+  "autoMaintenanceUntil": 1796945540321
 }
