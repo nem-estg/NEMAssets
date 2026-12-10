@@ -591,8 +591,8 @@
     {
       "type": "convivio",
       "title": "Convívio",
-      "date": "17/12/2026",
-      "dateISO": "2026-12-17T22:00",
+      "date": "16/02/2027",
+      "dateISO": "2027-02-16T22:00",
       "status": "A anunciar",
       "location": "Tascadentro",
       "formUrl": "",
@@ -604,7 +604,7 @@
       "weekDates": "",
       "cardColor": "#1a1a2e",
       "bgImage": "",
-      "dateISOEnd": "2026-12-18T01:30"
+      "dateISOEnd": "2027-02-17T01:30"
     },
     {
       "type": "convivio",
@@ -2950,5 +2950,5 @@
   ],
   "forms": [],
   "autoMaintenanceEnabled": true,
-  "autoMaintenanceUntil": 1796945309037
+  "autoMaintenanceUntil": 1796945321811
 }
