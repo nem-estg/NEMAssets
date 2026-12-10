@@ -641,6 +641,15 @@
       "cardColor": "#1a1a2e",
       "bgImage": "",
       "dateISOEnd": "2026-12-11T02:30"
+    },
+    {
+      "type": "regular",
+      "title": "Novo Evento",
+      "date": "A anunciar",
+      "dateISO": "",
+      "status": "A anunciar",
+      "location": "Local a definir",
+      "formUrl": ""
     }
   ],
   "announcementBanner": {
@@ -2968,5 +2977,5 @@
   ],
   "forms": [],
   "autoMaintenanceEnabled": true,
-  "autoMaintenanceUntil": 1796945356715
+  "autoMaintenanceUntil": 1796945365456
 }
