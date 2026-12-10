@@ -558,11 +558,11 @@
       "date": "17/12/2026",
       "dateISO": "2026-12-17T22:00",
       "status": "MARCADO",
-      "location": "Tascadentro",
+      "location": "Merendeira da Sé",
       "formUrl": "",
       "nemLogo": "Vetorizado.svg",
       "guestLogo": "",
-      "barLogo": "https://cdn.jsdelivr.net/gh/antniom/NEMAssets@main/assets/images/bars/bars_1788483362126_549.png",
+      "barLogo": "assets/convivio/logo-merendeira-transp.png",
       "tokenInfo": "1 senha - 2,5€ - 3 imperiais/shots da casa ou 2 sangrias/sidras/shots ou 1 bifana",
       "price": "",
       "weekDates": "",
@@ -2932,5 +2932,5 @@
   ],
   "forms": [],
   "autoMaintenanceEnabled": true,
-  "autoMaintenanceUntil": 1796945227521
+  "autoMaintenanceUntil": 1796945230483
 }
