@@ -598,7 +598,7 @@
       "formUrl": "",
       "nemLogo": "Vetorizado.svg",
       "guestLogo": "",
-      "barLogo": "https://cdn.jsdelivr.net/gh/antniom/NEMAssets@main/assets/images/bars/bars_1788483362126_549.png",
+      "barLogo": "",
       "tokenInfo": "1 senha - 2,5€ - 3 imperiais/shots da casa ou 2 sangrias/sidras/shots ou 1 bifana",
       "price": "",
       "weekDates": "",
@@ -2986,5 +2986,5 @@
   ],
   "forms": [],
   "autoMaintenanceEnabled": true,
-  "autoMaintenanceUntil": 1796945368866
+  "autoMaintenanceUntil": 1796945371485
 }
