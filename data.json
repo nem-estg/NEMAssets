@@ -666,11 +666,11 @@
       "date": "13/02/2027",
       "dateISO": "2027-02-13T22:00",
       "status": "A anunciar",
-      "location": "Merendeira da Sé",
+      "location": "Tascadentro",
       "formUrl": "",
       "nemLogo": "Vetorizado.svg",
       "guestLogo": "",
-      "barLogo": "",
+      "barLogo": "https://cdn.jsdelivr.net/gh/antniom/NEMAssets@main/assets/images/bars/bars_1788483362126_549.png",
       "tokenInfo": "1 senha - 2,5€ - 3 imperiais/shots da casa ou 2 sangrias/sidras/shots ou 1 bifana",
       "price": "",
       "weekDates": "",
@@ -3004,5 +3004,5 @@
   ],
   "forms": [],
   "autoMaintenanceEnabled": true,
-  "autoMaintenanceUntil": 1796945524811
+  "autoMaintenanceUntil": 1796945531653
 }
