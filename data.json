@@ -609,8 +609,8 @@
     {
       "type": "convivio",
       "title": "Convívio",
-      "date": "A anunciar",
-      "dateISO": "2026-12-10T22:00",
+      "date": "17/12/2026",
+      "dateISO": "2026-12-17T22:00",
       "status": "A anunciar",
       "location": "Merendeira da Sé",
       "formUrl": "",
@@ -622,7 +622,7 @@
       "weekDates": "",
       "cardColor": "#1a1a2e",
       "bgImage": "",
-      "dateISOEnd": "2026-12-11T02:30"
+      "dateISOEnd": "2026-12-18T02:30"
     },
     {
       "type": "convivio",
@@ -3004,5 +3004,5 @@
   ],
   "forms": [],
   "autoMaintenanceEnabled": true,
-  "autoMaintenanceUntil": 1796945456129
+  "autoMaintenanceUntil": 1796945477639
 }
