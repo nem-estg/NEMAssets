@@ -593,7 +593,7 @@
       "title": "Convívio",
       "date": "04/03/2027",
       "dateISO": "2027-03-04T22:00",
-      "status": "AGENDADO",
+      "status": "MARCADO",
       "location": "Tascadentro",
       "formUrl": "",
       "nemLogo": "Vetorizado.svg",
@@ -3004,5 +3004,5 @@
   ],
   "forms": [],
   "autoMaintenanceEnabled": true,
-  "autoMaintenanceUntil": 1796945444428
+  "autoMaintenanceUntil": 1796945451635
 }
