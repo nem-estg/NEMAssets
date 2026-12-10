@@ -622,7 +622,7 @@
       "weekDates": "",
       "cardColor": "#1a1a2e",
       "bgImage": "",
-      "dateISOEnd": "2026-12-18T01:00"
+      "dateISOEnd": "2026-12-18T01:30"
     },
     {
       "type": "convivio",
@@ -3004,5 +3004,5 @@
   ],
   "forms": [],
   "autoMaintenanceEnabled": true,
-  "autoMaintenanceUntil": 1796945503522
+  "autoMaintenanceUntil": 1796945506478
 }
