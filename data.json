@@ -3075,6 +3075,5 @@
     }
   ],
   "forms": [],
-  "autoMaintenanceEnabled": true,
-  "autoMaintenanceUntil": 1797522281894
+  "autoMaintenanceEnabled": true
 }
