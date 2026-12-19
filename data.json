@@ -69,13 +69,23 @@
     }
   ],
   "instagramPosts": [
+    "https://www.instagram.com/p/DhDep1_tKdp/",
     "https://www.instagram.com/p/DeOvv18Acpp/",
-    "https://www.instagram.com/p/DeH_CleN0o6/",
-    "https://www.instagram.com/p/DeCg0AyjT9n/"
+    "https://www.instagram.com/p/DeH_CleN0o6/"
   ],
   "instagramConfig": {
     "mode": "auto",
     "autoPosts": [
+      {
+        "id": "4054218906434578281",
+        "shortcode": "DhDep1_tKdp",
+        "caption": "Último convívio do ano! 🍺🍺\n\n📍TascaDentro\n⏱️ A partir das 22h \n\nVenham festejar connosco num pré para o Natal !!! 🎄🍺🔥",
+        "media_type": "IMAGE",
+        "media_url": "/api/instagram?action=image&code=DhDep1_tKdp",
+        "thumbnail_url": "/api/instagram?action=image&code=DhDep1_tKdp",
+        "permalink": "https://www.instagram.com/p/DhDep1_tKdp/",
+        "timestamp": "2026-12-17T15:19:01.000Z"
+      },
       {
         "id": "4003347114695445097",
         "shortcode": "DeOvv18Acpp",
@@ -95,19 +105,9 @@
         "thumbnail_url": "/api/instagram?action=image&code=DeH_CleN0o6",
         "permalink": "https://www.instagram.com/p/DeH_CleN0o6/",
         "timestamp": "2026-10-05T19:45:45.000Z"
-      },
-      {
-        "id": "3999903730807684967",
-        "shortcode": "DeCg0AyjT9n",
-        "caption": "Aconteceu, malta.\nA Letícia finalmente fartou-se de receber mensagens a perguntar “Olá Letícia tudo bem? Ainda dá para encomendar a merch?” e nós tivemos de resolver o assunto antes que ela se passasse da cabeça.\nA partir de agora já não há desculpas para deixarem passar prazos, jantares ou novidades do curso. A nossa app já envia notificações diretamente para o telemóvel.\nArrastem para o lado para ver como se faz, tanto para iPhone como para Android:\n1- Adicionem o site ao ecrã principal \n2- Abram o atalho e ativem as notificações \nDemora 30 segundos e poupam a paciência da Letícia. Link na bio.",
-        "media_type": "CAROUSEL_ALBUM",
-        "media_url": "/api/instagram?action=image&code=DeCg0AyjT9n",
-        "thumbnail_url": "/api/instagram?action=image&code=DeCg0AyjT9n",
-        "permalink": "https://www.instagram.com/p/DeCg0AyjT9n/",
-        "timestamp": "2026-10-03T16:41:43.000Z"
       }
     ],
-    "lastFetched": "17/12/2026 às 06:14",
+    "lastFetched": "19/12/2026 às 06:14",
     "syncSource": "public-profile"
   },
   "githubUploadOwner": "Antniom",
