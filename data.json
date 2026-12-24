@@ -69,13 +69,23 @@
     }
   ],
   "instagramPosts": [
+    "https://www.instagram.com/p/DhT1E1eNHZV/",
     "https://www.instagram.com/p/DhDep1_tKdp/",
-    "https://www.instagram.com/p/DeOvv18Acpp/",
-    "https://www.instagram.com/p/DeH_CleN0o6/"
+    "https://www.instagram.com/p/DeOvv18Acpp/"
   ],
   "instagramConfig": {
     "mode": "auto",
     "autoPosts": [
+      {
+        "id": "4058821117949015637",
+        "shortcode": "DhT1E1eNHZV",
+        "caption": "⚙️ A equipa do NEM deseja a todos vocês um feliz natal e um próspero ano novo 🍻❤️\n\n(Guardar a IA para estudar na época de exames, não está fácil para ninguém)",
+        "media_type": "IMAGE",
+        "media_url": "/api/instagram?action=image&code=DhT1E1eNHZV",
+        "thumbnail_url": "/api/instagram?action=image&code=DhT1E1eNHZV",
+        "permalink": "https://www.instagram.com/p/DhT1E1eNHZV/",
+        "timestamp": "2026-12-23T23:43:09.000Z"
+      },
       {
         "id": "4054218906434578281",
         "shortcode": "DhDep1_tKdp",
@@ -95,19 +105,9 @@
         "thumbnail_url": "/api/instagram?action=image&code=DeOvv18Acpp",
         "permalink": "https://www.instagram.com/p/DeOvv18Acpp/",
         "timestamp": "2026-10-08T12:00:06.000Z"
-      },
-      {
-        "id": "4001444048546515514",
-        "shortcode": "DeH_CleN0o6",
-        "caption": "Vais cair na armadilha? 🍻\nAmanhã dia 6, o convívio é com Mecânica e CF na Merendeira da Sé! Traz sede e boa disposição e vem festejar connosco!!\nAté já 👋",
-        "media_type": "IMAGE",
-        "media_url": "/api/instagram?action=image&code=DeH_CleN0o6",
-        "thumbnail_url": "/api/instagram?action=image&code=DeH_CleN0o6",
-        "permalink": "https://www.instagram.com/p/DeH_CleN0o6/",
-        "timestamp": "2026-10-05T19:45:45.000Z"
       }
     ],
-    "lastFetched": "23/12/2026 às 06:14",
+    "lastFetched": "24/12/2026 às 06:14",
     "syncSource": "public-profile"
   },
   "githubUploadOwner": "Antniom",
